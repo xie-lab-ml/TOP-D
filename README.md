@@ -187,11 +187,13 @@ python recipe/verification/check_core.py
 ## Citing TOP-D
 
 ```bibtex
-@article{xie2026trust,
+@inproceedings{
+xie2026trust,
 title={Trust Region Policy Distillation},
-author={Xie, Zhengpeng and Zhang, Li Lyna and Xie, Zeke and Yang, Mao},
-journal={arXiv preprint arXiv:2607.04751},
-year={2026}
+author={Zhengpeng Xie and Li Lyna Zhang and Zeke Xie and Mao Yang},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=ioYRAhS4qE}
 }
 ```
 
